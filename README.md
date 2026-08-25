@@ -1,21 +1,21 @@
 # one-s-mcp
 
-**MCP-серверы для 1С:Предприятие. ИИ-помощник знает вашу конфигурацию — а код не покидает периметр.**
+**MCP-серверы для 1С:Предприятие. ИИ-помощник знает вашу конфигурацию — и перестаёт выдумывать.**
 
 [Сайт](https://onesmcp.ru) · [Скачать](https://onesmcp.ru/download/) · [Документация](https://onesmcp.ru/docs/) · [Возможности](https://onesmcp.ru/features/) · [Как устроено](https://onesmcp.ru/how-it-works/) · [Дорожная карта](https://onesmcp.ru/roadmap/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/kak-ustroeno-dark.svg">
-  <img src="img/kak-ustroeno-light.svg" alt="Схема: XML-выгрузка конфигурации и расширений попадает в приложение one-s-mcp, оно локально строит индекс смысла и граф связей и отдаёт их ИИ-помощнику по протоколу MCP; наружу уходят только запросы агента к нейросети на ключе пользователя" width="100%">
+  <img src="img/kak-ustroeno-light.svg" alt="Схема: XML-выгрузка конфигурации и расширений попадает в приложение one-s-mcp, оно строит индекс смысла и граф связей и отдаёт их ИИ-помощнику по протоколу MCP — помощник отвечает по вашей конфигурации" width="100%">
 </picture>
 
 ## Что это
 
-Настольное приложение и набор MCP-серверов для разработчиков и архитекторов 1С:Предприятие. Приложение разбирает XML-выгрузку вашей конфигурации и расширений, строит по ней семантический указатель и граф связей **локально, на вашей машине**, и отдаёт это знание ИИ-помощнику по протоколу Model Context Protocol.
+Настольное приложение и набор MCP-серверов для аналитиков, разработчиков и архитекторов 1С:Предприятие. Приложение разбирает XML-выгрузку вашей конфигурации и расширений, строит по ней семантический указатель и граф связей и отдаёт это знание ИИ-помощнику по протоколу Model Context Protocol.
 
-Помощник перестаёт выдумывать методы и объекты: он отвечает по вашей конфигурации — с учётом расширений, с реальными сигнатурами методов платформы и функций БСП.
+**Помощник перестаёт выдумывать методы и объекты** — он отвечает по вашей конфигурации, с учётом расширений, с реальными сигнатурами методов платформы и функций БСП. Спрашивать можно обычными словами: где это считается, что сломается, если тронуть объект, из чего сложилась цифра в отчёте.
 
-Разбор, индексация, поиск и граф выполняются на машине пользователя. Наружу уходят только запросы встроенного ИИ-агента — к той нейросети, ключ которой подключил сам пользователь.
+Разбор, индексация, поиск и граф считаются на вашей машине: исходники для этого никуда не отправляются. Наружу уходят только запросы встроенного ИИ-агента — к той нейросети, ключ которой подключил сам пользователь.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/app-home.png">
@@ -129,4 +129,4 @@
 
 ### In English
 
-**one-s-mcp** — a set of MCP servers plus a desktop app for 1C:Enterprise developers. It parses your configuration XML export, builds a semantic index and a dependency graph **locally**, and serves that knowledge to AI assistants over the Model Context Protocol: semantic code and metadata search, call graph, change-impact analysis with extension overrides applied, 1C platform and SSL reference lookup, code checks against 1C development standards, configuration diff with client-ready reports, managed form and processor generation, and natural-language queries against a live database (read-only, under the user's own rights). Source code stays inside your perimeter — only the built-in agent's requests leave, addressed to the model whose key you provide. Windows, stdio transport, currently in free open beta. Site: [onesmcp.ru](https://onesmcp.ru).
+**one-s-mcp** — a set of MCP servers plus a desktop app for 1C:Enterprise analysts, developers and architects. It parses your configuration XML export, builds a semantic index and a dependency graph **locally**, and serves that knowledge to AI assistants over the Model Context Protocol: semantic code and metadata search, call graph, change-impact analysis with extension overrides applied, 1C platform and SSL reference lookup, code checks against 1C development standards, configuration diff with client-ready reports, managed form and processor generation, and natural-language queries against a live database (read-only, under the user's own rights). Source code stays inside your perimeter — only the built-in agent's requests leave, addressed to the model whose key you provide. Windows, stdio transport, currently in free open beta. Site: [onesmcp.ru](https://onesmcp.ru).

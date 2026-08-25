@@ -17,8 +17,8 @@
 
   <!-- периметр -->
   <rect x="28" y="150" width="1144" height="392" rx="18" fill="none" stroke="#0f7d75" stroke-width="2" stroke-dasharray="10 7"/>
-  <rect x="52" y="136" width="508" height="28" rx="6" fill="#ffffff"/>
-  <text x="66" y="157" font-size="17" font-weight="600" fill="#0f7d75">Ваша машина: код и метаданные не покидают периметр</text>
+  <rect x="52" y="136" width="452" height="28" rx="6" fill="#ffffff"/>
+  <text x="66" y="157" font-size="17" font-weight="600" fill="#0f7d75">Ваша машина: разбор, индекс и граф считаются здесь</text>
 
   <!-- выгрузка -->
   <rect x="58" y="266" width="212" height="150" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
@@ -66,5 +66,5 @@
 
   <line x1="1016" y1="238" x2="1016" y2="120" stroke="#59636e" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrowOut)"/>
 
-  <text x="600" y="530" text-anchor="middle" font-size="15" fill="#59636e">Разбор, индексация, поиск и граф считаются на машине разработчика. Наружу уходят только запросы агента к нейросети.</text>
+  <text x="600" y="530" text-anchor="middle" font-size="15" fill="#59636e">Помощник отвечает по вашей конфигурации: код, метаданные, расширения, справка платформы и БСП — вместо выдуманных методов.</text>
 </svg>
